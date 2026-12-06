@@ -1,13 +1,9 @@
-# Data Engineering
+# Data Engineering Projects
 
-## Data Warehousing & Dimensional Modeling
-
-- [Olist ETL Apache Hop](https://github.com/joaoal1998/etl_olist_apache_hop): Star Schema in PostgreSQL/Supabase, ETL built with Apache Hop orchestrated via Docker.
-- [JJBike V1](https://github.com/mlbvncs/JJBike_V1):  Star Schema in PostgreSQL, SCD Type 2 via CTEs.
-- [JJBike V2](https://github.com/mlbvncs/JJBike_V2):  Star Schema in SQL Server, SCD Type 2 via MERGE/OUTPUT.
-- [HotelAndStars](https://github.com/mlbvncs/HotelAndStars):  OLTP → OLAP modeling (ER model → Star Schema) in SQL Server.
-
-## ETL & Relational Data Modeling
-
-- [Olist Brazilian Ecommerce](https://github.com/mlbvncs/Olist_Brazilian_Ecommerce_Data_Analysis):  Python ETL loading data into MySQL (8 tables, PK/FK).
-- [Customer Shopping Behavior](https://github.com/mlbvncs/Customer_Shopping_Behavior_Data_Analysis):  Python ETL (pandas/SQLAlchemy) loading raw CSV into MySQL.
+- [mercadolivre-elt-dbt](https://github.com/mlbvncs/mercadolivre-elt-dbt): Pipeline ELT com extração da API GeckoAPI, armazenamento no S3 em camadas bronze, silver e gold, transformação em Python e dbt com DuckDB, arquivos Parquet, modelagem dimensional em esquema estrela e orquestração diária com Airflow e Docker.
+- [JJBike_V2](https://github.com/mlbvncs/JJBike_V2): Modelagem OLTP e OLAP em SQL Server; ETL em T-SQL para esquema estrela, dimensões com SCD Tipo 2 e detecção de exclusões; dimensão de tempo, tabela fato, KPIs e cubo SSAS.
+- [Olist_Brazilian_Ecommerce_Data_Analysis](https://github.com/mlbvncs/Olist_Brazilian_Ecommerce_Data_Analysis): ETL em Python para limpeza, transformação e enriquecimento de dados; separação em arquivos CSV brutos e processados; carga de oito tabelas no MySQL com tipos definidos e integridade referencial.
+- [JJBike_V1](https://github.com/mlbvncs/JJBike_V1): Modelagem OLTP e OLAP em PostgreSQL; transformação SQL para esquema estrela, com tabela fato e dimensões; histórico de alterações com SCD Tipo 2 e carga temporal dos fatos.
+- [Customer_Shopping_Behavior_Data_Analysis](https://github.com/mlbvncs/Customer_Shopping_Behavior_Data_Analysis): ETL em Python com tratamento de valores ausentes e duplicidades, padronização e criação de colunas; exportação dos dados processados e carga em tabela MySQL.
+- [Brazilian_Championship_SeriesA_2025_Data_Analysis](https://github.com/mlbvncs/Brazilian_Championship_SeriesA_2025_Data_Analysis): Extração de dados do site da CBF via web scraping com Requests e BeautifulSoup; padronização dos nomes dos times e exportação para CSV.
+- [HotelAndStars](https://github.com/mlbvncs/HotelAndStars): Modelagem de dados relacional OLTP e dimensional OLAP em esquema estrela, com tabela fato e dimensões. O repositório contém diagramas de modelo, sem scripts ou pipeline de carga implementados.
