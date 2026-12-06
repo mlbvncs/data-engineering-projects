@@ -1,4 +1,4 @@
-# Data Engineering Projects
+# Projetos de Engenharia de Dados
 
 - [mercadolivre-elt-dbt](https://github.com/mlbvncs/mercadolivre-elt-dbt): Pipeline ELT com extração da API GeckoAPI, armazenamento no S3 em camadas bronze, silver e gold, transformação em Python e dbt com DuckDB, arquivos Parquet, modelagem dimensional em esquema estrela e orquestração diária com Airflow e Docker.
 - [JJBike_V2](https://github.com/mlbvncs/JJBike_V2): Modelagem OLTP e OLAP em SQL Server; ETL em T-SQL para esquema estrela, dimensões com SCD Tipo 2 e detecção de exclusões; dimensão de tempo, tabela fato, KPIs e cubo SSAS.
